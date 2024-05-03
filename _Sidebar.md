@@ -1,19 +1,19 @@
-* ##### [Introduction](https://github.com/ItzNotABug/appexpress/wiki)
+* [Introduction](https://github.com/ItzNotABug/appexpress/wiki)
 
-* ##### [Getting Started](https://github.com/ItzNotABug/appexpress/wiki/Getting-Started)
+* [Getting Started](https://github.com/ItzNotABug/appexpress/wiki/Getting-Started)
 
-* ##### [Navigation](https://github.com/ItzNotABug/appexpress/wiki/Navigation)
+* [Navigation](https://github.com/ItzNotABug/appexpress/wiki/Navigation)
 
-* ##### [Middlewares](https://github.com/ItzNotABug/appexpress/wiki/Middlewares)
+* [Middlewares](https://github.com/ItzNotABug/appexpress/wiki/Middlewares)
 
-* ##### [Parameters, Body & Wildcards](https://github.com/ItzNotABug/appexpress/wiki/Parameters,-Body-&-Wildcards)
+* [Parameters, Body & Wildcards](https://github.com/ItzNotABug/appexpress/wiki/Parameters,-Body-&-Wildcards)
 
-* ##### [Serving Static Content](https://github.com/ItzNotABug/appexpress/wiki/Serve-Static-Content)
+* [Serving Static Content](https://github.com/ItzNotABug/appexpress/wiki/Serve-Static-Content)
 
-* ##### [Rendering Content](https://github.com/ItzNotABug/appexpress/wiki/Rendering-Content)
+* [Rendering Content](https://github.com/ItzNotABug/appexpress/wiki/Rendering-Content)
 
-* ##### [Dependency Caching](https://github.com/ItzNotABug/appexpress/wiki/Dependency-Caching)
+* [Dependency Caching](https://github.com/ItzNotABug/appexpress/wiki/Dependency-Caching)
 
-* ##### [Web HTTP Compression](https://github.com/ItzNotABug/appexpress/wiki/Web-HTTP-Compression)
+* [Web HTTP Compression](https://github.com/ItzNotABug/appexpress/wiki/Web-HTTP-Compression)
 
-* #### [Request & Response](https://github.com/ItzNotABug/appexpress/wiki/Request-&-Response)
+* [Request & Response](https://github.com/ItzNotABug/appexpress/wiki/Request-&-Response)
