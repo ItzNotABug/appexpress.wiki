@@ -1,4 +1,7 @@
-Incorporate middleware to process requests:
+There are basically 2 ways to manage middleware, legacy and modern.
+
+---
+Legacy mode only allowed intercepting the incoming `request` and send/manage a `response` from there and then, see below -
 
 1. Direct:
     ```javascript
@@ -40,5 +43,20 @@ Incorporate middleware to process requests:
 **Note: Middlewares are processed in the order they are added.**
 
 ---
-**Limitations**: Middlewares in AppExpress are executed **before** executing your request/route handlers.
-Currently these cannot be used to _intercept_, _update_ or _modify_ the response when you do `response.send` or similar calls.
+
+Modern mode allows you to intercept the incoming `request` as well as the final processed `response`, see below -
+
+```javascript
+appExpress.middleware({
+  incoming: (request, response, log, error) => {},
+  outgoing: (request, interceptor, log, error) => {
+    // interceptor includes processed
+    // `body`, headers, and statusCode which you can modify!
+  }
+});
+```
+
+Depending on your use-case, you can use either extend `incoming`, or `outgoing` or both.
+
+---
+**Note**: Legacy and modern mode are both compatible with the latest version of AppExpress!
