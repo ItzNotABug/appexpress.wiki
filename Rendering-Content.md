@@ -7,13 +7,14 @@ appExpress.views('views');
 
 1. Serve static HTMLs:
 ```javascript
-appExpress.get('/', (request, response) => response.sendFile('index.html'));
+// make sure to add correct content-types.
+appExpress.get('/', (request, response) => response.binary('index.html'));
 ```
 
 2. Serve HTML from `string`:
 ```javascript
 const htmlString = '...';
-appExpress.get('/', (request, response) => response.send(htmlString, 200, 'text/html'));
+appExpress.get('/', (request, response) => response.text(htmlString, 200, 'text/html'));
 ```
 
 ### Using View Engines
