@@ -6,9 +6,9 @@ The `AppExpressResponse` object provides several methods to manage the HTTP resp
 |------------------------------------------|------------------------------------------------------------------|--------------------------------------------|
 | `empty()`                                | Return no content.                                               | NA                                         |
 | `redirect(url)`                          | Redirect to a specified URL. Use complete URL including schemes. | NA                                         |
-| `send(message, statusCode, contentType)` | Return a plain text response.                                    | statusCode: 200, contentType: 'text/plain' |
+| `text(message, statusCode, contentType)` | Return a plain text response.                                    | statusCode: 200, contentType: 'text/plain' |
 | `json(object, statusCode)`               | Return a JSON object.                                            | statusCode: 200                            |
-| `sendFile(filePath, statusCode)`         | Return HTML content.                                             | statusCode: 200                            |
+| `binary(contentOrPath, statusCode, contentType)`         | Return HTML content.                                             | statusCode: 200, contentType: 'text/plain'                            |
 | `render(filePath, options, statusCode)`  | Render the file with given options for the view engine.          | options: {}, statusCode: 200               |
 | `setHeaders(headers)`                    | Add custom headers to the response.                              | NA                                         |
 | `clearHeaders()`                         | Clears all the custom headers.                                   | NA                                         |
@@ -19,8 +19,9 @@ The `AppExpressRequest` object allows access to incoming HTTP request data:
 
 | Property/Method              | Description                                                  | Type    |
 |------------------------------|--------------------------------------------------------------|---------|
-| `bodyRaw`                    | Raw body as a string.                                        | String  |
-| `body`                       | Parsed body as JSON.                                         | JSON    |
+| `bodyText`                   | Raw body as a string.                                        | String  |
+| `bodyJson`                   | Parsed body as JSON.                                         | JSON    |
+| `bodyBinary`                 | Binary content if available.                                 | Buffer  |
 | `headers`                    | HTTP request headers.                                        | JSON    |
 | `scheme`                     | URL scheme (e.g., http or https).                            | String  |
 | `method`                     | HTTP method (e.g., GET, POST).                               | String  |
