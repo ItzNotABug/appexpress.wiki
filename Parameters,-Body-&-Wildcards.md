@@ -9,7 +9,7 @@
       const billing = new BillingClient();
       const result = await billing.verify(id, transactionID);
 
-      response.send(result.message);
+      response.text(result.message);
     });
 
 2. Get `body` contents for a `POST` request like this -
@@ -25,5 +25,5 @@
 3. Use a standard `*` for a particular method like this -
     ```javascript
     // Wildcard route for 404 errors
-    appExpress.get('*', (_, response) => response.send('404 Not Found'));
+    appExpress.get('*', (_, response) => response.text('404 Not Found'));
     ```
