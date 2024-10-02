@@ -5,7 +5,7 @@
     ```javascript
     // Simple GET route
     appExpress.get('/', (request, response) => {
-        response.send('Welcome to AppExpress!');
+        response.text('Welcome to AppExpress!');
     });
     
     // JSON response
@@ -15,7 +15,7 @@
     
     // Route with a handler function
     const homePageHandler = (request, response) => {
-        response.send('Home Page Content');
+        response.text('Home Page Content');
     };
     
     appExpress.get('/home', homePageHandler);
@@ -28,8 +28,8 @@
    1. Route File (`routes/test.js`) :
        ```javascript
        const router = new AppExpress.Router();
-       router.get('/ping', (request, response) => response.send('pong'));
-       router.post('/pong', (request, response) => response.send('ping'));
+       router.get('/ping', (request, response) => response.text('pong'));
+       router.post('/pong', (request, response) => response.text('ping'));
        
        export default router;
        ```
