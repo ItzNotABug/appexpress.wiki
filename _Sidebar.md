@@ -4,6 +4,8 @@
 
 * [Navigation](https://github.com/ItzNotABug/appexpress/wiki/Navigation)
 
+* [Clean URLs](https://github.com/ItzNotABug/appexpress/wiki/Clean-URLs)
+
 * [Middlewares](https://github.com/ItzNotABug/appexpress/wiki/Middlewares)
 
 * [Parameters, Body & Wildcards](https://github.com/ItzNotABug/appexpress/wiki/Parameters,-Body-&-Wildcards)
