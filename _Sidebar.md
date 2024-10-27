@@ -4,7 +4,7 @@
 
 * [Navigation](https://github.com/ItzNotABug/appexpress/wiki/Navigation)
 
-* [Clean URLs](https://github.com/ItzNotABug/appexpress/wiki/Clean-URLs)
+* [Clean URLs & Default Indexing](https://github.com/ItzNotABug/appexpress/wiki/Clean-URLs-&-Default-Indexing)
 
 * [Middlewares](https://github.com/ItzNotABug/appexpress/wiki/Middlewares)
 
